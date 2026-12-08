@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convite para a Carla ❤️</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  body{font-family:'Nunito',system-ui,sans-serif;background:linear-gradient(160deg,#3d0a1a 0%,#6e1230 55%,#8e1b3e 100%);min-height:100vh;background-attachment:fixed}
+  h1,h2{font-family:'Playfair Display',Georgia,serif}
+  .card{position:relative;z-index:10;background:#fff;color:#4a0d1f;border-radius:1.5rem;box-shadow:0 25px 50px -12px #0007;padding:1.5rem}
+  .card>*+*{margin-top:1.1rem}
+  .card h1{font-size:1.75rem;font-weight:800;color:#9f1239;line-height:1.2}
+  .card h2{font-size:1.1rem;font-weight:700;color:#9f1239}
+  .ctr{text-align:center}
+  .row{display:flex;gap:.75rem}.row>*{flex:1}
+  .note{font-size:.75rem;background:#fdf2f8;border:1px solid #fbcfe8;border-radius:.75rem;padding:.5rem .75rem}
+  .err{color:#be123c;font-weight:600;font-size:.875rem}
+  .heart{position:fixed;pointer-events:none;z-index:0;bottom:-40px;opacity:.25;animation:float linear infinite}
+  @keyframes float{to{transform:translateY(-115vh) rotate(25deg)}}
+  .opt{width:100%;text-align:left;border:2px solid #fbcfe8;border-radius:1rem;padding:.75rem 1rem;background:#fff;color:#4a0d1f;font-weight:600;transition:.15s;display:block}
+  .opt.sel{background:#fdf2f8;border-color:#be185d;box-shadow:0 0 0 3px #fbcfe888}
+  .opt.off{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+  .day{border:2px solid #fbcfe8;border-radius:.75rem;padding:.55rem 0;background:#fff;color:#4a0d1f;font-weight:700;transition:.15s}
+  .day.sel{background:#be185d;color:#fff;border-color:#be185d}
+  .day.off-date{opacity:.3;cursor:not-allowed;background:#f8fafc;border-color:#e2e8f0;text-decoration:line-through}
+  .btn{border-radius:9999px;padding:.8rem 1.4rem;font-weight:700;transition:.15s}
+  .btn:active{transform:scale(.97)}
+  .btn:disabled{opacity:.4;cursor:not-allowed}
+  .pri{background:#be185d;color:#fff}
+  .sec{background:#fce7f3;color:#831843}
+  .fld{width:100%;border:2px solid #fbcfe8;border-radius:1rem;padding:.7rem 1rem;background:#fff;color:#4a0d1f}
+  .fld:focus,.opt:focus-visible,.btn:focus-visible,.day:focus-visible{outline:3px solid #f472b6;outline-offset:2px}
+  #toast{transition:.3s;transform:translate(-50%,-30px);opacity:0}
+  #toast.show{transform:translate(-50%,0);opacity:1}
+  #peek{animation:peek 4s ease-in-out infinite}
+  @keyframes peek{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-6px) rotate(4deg)}}
+  @media (prefers-reduced-motion:reduce){.heart,#peek{animation:none}}
+</style>
+</head>
+<body class="text-rose-50">
+<div id="hearts" aria-hidden="true"></div>
+<div id="toast" class="fixed top-4 left-1/2 z-50 bg-white text-rose-800 font-bold rounded-full shadow-2xl px-5 py-3 text-sm max-w-[90vw] text-center pointer-events-none"></div>
+
+<main id="main" class="relative z-10 max-w-md mx-auto px-4 pt-20 pb-16">
+
+<div id="carla">
+<div id="peek" aria-hidden="true" class="absolute right-8 select-none" style="top:-4.4rem;z-index:0;width:6.5rem;height:5.5rem">
+<svg viewBox="0 0 100 85" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="22" cy="52" rx="9" ry="14" fill="#fff"/><ellipse cx="78" cy="52" rx="9" ry="14" fill="#fff"/>
+<circle cx="50" cy="48" r="26" fill="#f0c7a2"/>
+<path d="M24 52c0 22 12 33 26 33s26-11 26-33c-6 8-14 10-26 10S30 60 24 52z" fill="#fff"/>
+<path d="M40 64q10 5 20 0q-10-6-20 0z" fill="#f0c7a2"/>
+<path d="M33 52q17-12 34 0" fill="#fff" stroke="#fff" stroke-width="3"/>
+<circle cx="40" cy="47" r="5" fill="#fff" stroke="#999" stroke-width=".8"/><circle cx="60" cy="47" r="5" fill="#fff" stroke="#999" stroke-width=".8"/>
+<circle cx="38.5" cy="48.5" r="2.4" fill="#222"/><circle cx="58.5" cy="48.5" r="2.4" fill="#222"/>
+<path d="M33 40q7-5 14-1M53 39q7-4 14 1" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+<ellipse cx="50" cy="32" rx="44" ry="8" fill="#ecdcab"/>
+<path d="M28 32c0-20 8-28 22-28s22 8 22 28z" fill="#f4e8bd"/>
+<path d="M28 30h44v5H28z" fill="#2a2a2a"/>
+</svg></div>
+
+<section id="p1" class="card">
+  <h1>Oi Carla! Você aceita um date com o Elder? 💘</h1>
+  <div class="space-y-3">
+    <h2>🙋‍♂️ Sobre mim</h2>
+    <p class="text-sm leading-relaxed">Tenho ataxia (SCA1). Ela afeta um pouco a mobilidade física e posso precisar do seu ombro de vez em quando, mas garanto que ao vivo sou bem melhor do que qualquer pesquisa na internet!</p>
+    <button class="opt" data-ata="ok">Por mim tudo bem ❤️</button>
+    <button class="opt" data-ata="res">Tenho ressalvas 😅</button>
+  </div>
+  <div id="blk-when" class="space-y-3">
+    <h2>📅 Quando?</h2>
+    <input id="date" type="hidden">
+    <div class="border-2 border-pink-200 rounded-2xl p-3 bg-white" role="group" aria-label="Data do encontro">
+      <p class="text-center font-bold text-rose-800 mb-2">Dezembro 2026</p>
+      <div class="grid grid-cols-7 gap-1 text-center text-[11px] font-bold text-rose-700 mb-1"><span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span></div>
+      <div id="cal" class="grid grid-cols-7 gap-1"></div>
+    </div>
+    <select id="time" class="fld" aria-label="Horário">
+      <option value="">Escolha o horário</option>
+      <option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option>
+    </select>
+    <p id="reserva-msg" class="note text-rose-900 hidden"></p>
+  </div>
+  <div id="blk-where" class="space-y-3">
+    <h2>🍴 Onde?</h2>
+    <div class="opt" role="button" tabindex="0" data-rest="Misaki">🍣 Misaki <a class="ml-1 text-pink-700 underline text-sm" href="https://www.instagram.com/misakirestaurante/" target="_blank" rel="noopener">@misakirestaurante</a></div>
+  </div>
+  <p id="err1" class="err hidden"></p>
+  <div class="row">
+    <button id="yes" class="btn pri">Sim 💖</button>
+    <button id="no" class="btn sec">Não 😅</button>
+  </div>
+</section>
+
+<section id="no-s" class="card ctr hidden">
+  <p class="text-2xl font-bold text-rose-800" style="font-family:'Playfair Display',serif">Respeito sua opinião, mas é uma opinião burra! 😅</p>
+  <div class="row">
+    <button class="btn sec" data-go="p1" data-back>⬅️ Mudar de ideia</button>
+    <button id="conclude-no" class="btn pri">Concluir ✅</button>
+  </div>
+</section>
+
+<section id="refuse" class="card ctr hidden">
+  <div class="text-6xl">👋</div>
+  <h1>Até mais!</h1>
+  <p>Resposta enviada com sucesso. ✨</p>
+  <button class="btn sec" data-reset>⬅️ Recomeçar</button>
+</section>
+
+<section id="addr" class="card hidden">
+  <h1>🏠 Seu endereço</h1>
+  <p class="text-sm leading-relaxed">💌 Perfeito, Carla! Passo aí no horário combinado.. e te deixo na volta, com segurança, pra não preocupar sua mãe. Vamos de Uber! 🚗</p>
+  <input id="a-end" class="fld" type="text" placeholder="Ex.: Rua das Flores, 123" autocomplete="street-address" aria-label="Endereço completo">
+  <p id="err2" class="err hidden">Preencha o endereço para continuar.</p>
+  <div class="row">
+    <button class="btn sec" data-go="p1" data-back>⬅️ Voltar</button>
+    <button id="to-pic" class="btn pri">Próximo ➡️</button>
+  </div>
+</section>
+
+<section id="pic" class="card hidden">
+  <h1>💋 Pergunta do beijo</h1>
+  <p class="text-lg">E se o clima esquentar depois do jantar... posso te dar um beijo no final do nosso date? 💋</p>
+  <div class="space-y-3">
+    <button class="opt ctr" data-est="sim">Pode ser 💋<span class="block text-xs font-normal text-pink-700 mt-1">clique e saiba mais</span></button>
+    <button class="opt ctr" data-est="nao">Melhor só o papo 😇<span class="block text-xs font-normal text-pink-700 mt-1">clique e saiba mais</span></button>
+  </div>
+  <div class="row">
+    <button class="btn sec" data-go="addr" data-back>⬅️ Voltar</button>
+  </div>
+</section>
+
+<section id="pic-sim" class="card hidden">
+  <h1>Pode ser 💋</h1>
+  <div id="m-list" class="space-y-3">
+    <p class="note text-sm font-medium text-rose-900">🤍 Você pode mudar de ideia a qualquer momento, é só falar! Escolha uma opção abaixo:</p>
+    <button type="button" class="opt" data-termo="Cláusula da Folga do Treino">
+      <b>🏋️ Cláusula da Folga do Treino</b><br>
+      <span class="text-xs font-normal">Jantar livre de contagem de macros e avaliação física.. hoje o único treino permitido é dar boas risadas.</span>
+    </button>
+    <button type="button" class="opt" data-termo="Cláusula da Sobremesa">
+      <b>🍰 Cláusula da Sobremesa</b><br>
+      <span class="text-xs font-normal">Sobremesa liberada, sem sermão e sem contar macros.</span>
+    </button>
+    <button type="button" class="opt" data-termo="Cláusula do Beijo">
+      <b>💋 Cláusula do Beijo</b><br>
+      <span class="text-xs font-normal">Só com o consentimento dos dois, e pode ser interrompido a qualquer momento (com pausa para hidratar).</span>
+    </button>
+  </div>
+  <p id="err3" class="err hidden">Escolha uma opção acima para continuar.</p>
+  <div class="row">
+    <button class="btn sec" data-go="pic" data-back>⬅️ Voltar</button>
+    <button id="to-sum" class="btn pri">Próximo ➡️</button>
+  </div>
+</section>
+
+<section id="pic-nao" class="card hidden">
+  <h1>Melhor só o papo 😇</h1>
+  <div id="m-no" class="space-y-3">
+    <p class="note text-sm font-medium text-rose-900">Sem problemas! O importante é te conhecer e aproveitar o jantar. Na volta eu deixo você em casa. 😉🚗 Depois a gente vê o que rola!</p>
+  </div>
+  <div class="row">
+    <button class="btn sec" data-go="pic" data-back>⬅️ Voltar</button>
+    <button id="to-sum-nao" class="btn pri">Próximo ➡️</button>
+  </div>
+</section>
+
+<section id="p3" class="card hidden">
+  <h1>Resumo do Nosso Date: 📝✨</h1>
+  <div class="bg-pink-50 rounded-2xl p-4 text-sm space-y-1">
+    <p>📅 <b id="s-dt"></b></p>
+    <p>🍴 <b id="s-rest"></b></p>
+    <p>🏠 <b id="s-addr"></b></p>
+    <p>💋 <b id="s-mot"></b></p>
+  </div>
+  <p id="s-reserva" class="note text-sm font-medium text-rose-900 hidden"></p>
+  <p id="aviso" class="note text-sm font-medium text-rose-900 hidden">💪 <b>Aviso importante:</b> A ataxia afeta só um pouco o equilíbrio ao andar.. mas pra beijar a estabilidade é 100%! 😉</p>
+  <div class="space-y-2 text-sm">
+    <p>🎬 <b>Filmes e Séries:</b> O que você tem assistido e recomenda.</p>
+    <p>✈️ <b>Viagens:</b> Lugares que já visitou e os que quer conhecer.</p>
+    <p>💼 <b>Trabalho e Sonhos:</b> O que você faz e para onde quer ir.</p>
+    <p>☕ <b>Boas Conversas:</b> Planos, hobbies e boas risadas sem pressa.</p>
+  </div>
+  <div id="seal" class="rounded-2xl text-white p-4 text-center text-sm font-semibold"></div>
+  <button id="conclude-yes" class="btn pri w-full">Concluir ✅</button>
+  <div class="row">
+    <button class="btn sec" data-go="pic" data-back>⬅️ Mudar ideia</button>
+    <button class="btn sec" data-reset>🔄 Refazer tudo</button>
+  </div>
+</section>
+
+<section id="done" class="card ctr hidden">
+  <div class="text-6xl">💌</div>
+  <h1>Até o nosso date, Carla!!</h1>
+  <p>Sua resposta foi confirmada com sucesso! ✨</p>
+  <button class="btn sec" data-reset>⬅️ Recomeçar</button>
+</section>
+</div>
+
+</main>
+
+<script>
+const API='https://sheetdb.io/api/v1/akn2zy1h1dr0y';
+const SHEET_NAME='Carla';
+const $=id=>document.getElementById(id);
+let S,M;
+const fresh=()=>({ata:null,date:'',time:'',rest:'Misaki',sim:false,addr:''});
+
+const SELOS={
+  'Cláusula da Folga do Treino':['🏋️‍♂️','Folga Oficial','Treino suspenso por hoje.. foco total em conversar e curtir o momento!','#9f1239'],
+  'Cláusula da Sobremesa':['🍰','Sobremesa Liberada','Doce sem culpa e sem planilha.. o que importa é aproveitar a noite!','#be185d'],
+  'Cláusula do Beijo':['💋','Fechamento de Ouro','Se o clima bater no final, já tem cláusula aprovada no ritmo certo!','#831843'],
+  'nao':['😇','Papo & Conexão','Conversa boa, jantar tranquilo e volta segura pra casa.. tudo no seu tempo! ✨','#b45309']
+};
+
+// Corações flutuantes
+for(let i=0;i<14;i++){
+  const h=document.createElement('div');h.className='heart';h.textContent=i%3?'❤️':'💖';
+  h.style.left=Math.random()*100+'%';h.style.fontSize=(16+Math.random()*28)+'px';
+  h.style.animationDuration=(12+Math.random()*14)+'s';h.style.animationDelay=(-Math.random()*20)+'s';
+  $('hearts').appendChild(h);
+}
+
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),2600);}
+
+const VIEWS=['p1','no-s','refuse','addr','pic','pic-sim','pic-nao','p3','done'];
+let cur='p1';
+function go(id){cur=id;VIEWS.forEach(v=>$(v).classList.toggle('hidden',v!==id));window.scrollTo({top:0,behavior:'smooth'});}
+
+function resetM(){
+  M={est:null,termo:''};
+  $('err3').classList.add('hidden');
+  mark('[data-est]','est','');
+  mark('[data-termo]','termo','');
+}
+
+function back(to){
+  if(cur==='addr'){S.sim=false;}
+  if(cur==='pic-sim'||cur==='pic-nao'||cur==='p3'){resetM();}
+  go(to);
+}
+
+function mark(sel,attr,val){document.querySelectorAll(sel).forEach(b=>b.classList.toggle('sel',b.dataset[attr]===val));}
+
+function updateReservaMsg(){
+  const box=$('reserva-msg');
+  if(!S.time||S.time==='19:00'){
+    box.classList.add('hidden');
+    box.textContent='';
+    return;
+  }
+  box.classList.remove('hidden');
+  box.innerHTML='📌 <b>Aviso:</b> A reserva só está feita para às <b>19:00</b>.';
+}
+
+function resetAll(){
+  S=fresh();resetM();
+  $('date').value='';$('time').value='';markCal();
+  updateReservaMsg();
+  $('a-end').value='';
+  $('err2').classList.add('hidden');
+  document.querySelectorAll('#carla .opt').forEach(b=>b.classList.remove('sel'));
+  lock(false);
+  mark('[data-rest]','rest',S.rest);
+  go('p1');
+}
+
+// Ataxia
+function lock(on){
+  ['blk-when','blk-where'].forEach(i=>{const e=$(i);e.classList.toggle('opacity-40',on);e.classList.toggle('pointer-events-none',on);e.toggleAttribute('inert',on);});
+  $('yes').disabled=on;
+}
+document.querySelectorAll('[data-ata]').forEach(b=>b.onclick=()=>{
+  S.ata=b.dataset.ata;mark('[data-ata]','ata',S.ata);
+  const res=S.ata==='res';
+  if(res){S.date='';S.time='';S.rest='';S.sim=false;$('date').value='';$('time').value='';updateReservaMsg();markCal();mark('[data-rest]','rest','');$('err1').classList.add('hidden');}
+  lock(res);
+  if(!res){S.rest='Misaki';mark('[data-rest]','rest',S.rest);}
+});
+
+// Calendário: Dezembro 2026, só o dia 12 está disponível
+const DIAS=[12];
+function markCal(){document.querySelectorAll('#cal [data-d]').forEach(b=>b.classList.toggle('sel',b.dataset.d===S.date));}
+for(let e=0;e<1;e++){$('cal').appendChild(document.createElement('div'));}
+for(let d=1;d<=31;d++){
+  const box=document.createElement('button');box.type='button';
+  const iso='2026-12-'+String(d).padStart(2,'0');
+  if(!DIAS.includes(d)){
+    box.className='day off-date';box.disabled=true;box.textContent=d;
+  } else {
+    box.className='day';box.textContent=d;box.dataset.d=iso;
+    box.onclick=()=>{
+      const v=S.date===iso?'':iso;
+      S.date=v;$('date').value=v;markCal();
+    };
+  }
+  $('cal').appendChild(box);
+}
+$('time').onchange=e=>{
+  S.time=e.target.value;
+  updateReservaMsg();
+};
+
+// Restaurante
+document.querySelectorAll('[data-rest]').forEach(b=>{
+  const pick=ev=>{
+    if(ev.target.closest('a')||b.classList.contains('off'))return;
+    S.rest=b.dataset.rest;mark('[data-rest]','rest',S.rest);
+  };
+  b.onclick=pick;b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(e);}};
+});
+
+// Sim / Não
+$('yes').onclick=()=>{
+  const miss=[];
+  if(S.ata!=='ok')miss.push('aceite a parte da ataxia');
+  if(!S.date)miss.push('escolha a data');
+  if(!S.time)miss.push('escolha o horário');
+  if(!S.rest)miss.push('escolha o restaurante');
+  const e=$('err1');
+  if(miss.length){e.textContent='Falta: '+miss.join(', ')+'.';e.classList.remove('hidden');return;}
+  e.classList.add('hidden');S.sim=true;go('addr');
+};
+$('no').onclick=()=>{S.sim=false;$('err1').classList.add('hidden');go('no-s');};
+
+// Endereço
+$('to-pic').onclick=()=>{
+  const end=$('a-end').value.trim();
+  if(!end){$('err2').classList.remove('hidden');return;}
+  $('err2').classList.add('hidden');
+  S.addr=end;
+  go('pic');
+};
+
+function summary(){
+  const [y,m,d]=S.date.split('-');
+  $('s-dt').textContent=`${d}/${m}/${y} às ${S.time}`;
+  $('s-rest').textContent=S.rest;
+  $('s-addr').textContent='Uber busca você em: '+S.addr;
+  $('s-mot').textContent=M.est==='sim'?`Beijo no final: pode ser (${M.termo})`:'Só o papo, na volta eu deixo você em casa 😉';
+  const sRes=$('s-reserva');
+  if(S.time!=='19:00'){
+    sRes.classList.remove('hidden');
+    sRes.innerHTML='📌 <b>Aviso:</b> A reserva só está feita para às <b>19:00</b>.';
+  } else {
+    sRes.classList.add('hidden');
+    sRes.textContent='';
+  }
+  const sl = M.est==='sim' ? SELOS[M.termo] : SELOS['nao'];
+  $('aviso').classList.toggle('hidden',M.est!=='sim');
+  $('seal').style.background=sl[3];
+  $('seal').innerHTML=`<div class="text-4xl">${sl[0]}</div><div class="text-base font-bold mt-1">Selo ${sl[1]}</div><div class="mt-1 font-normal">${sl[2]}</div>`;
+  go('p3');
+}
+
+// Envio para SheetDB
+async function send(resp){
+  const data={
+    data_envio:new Date().toLocaleString('pt-BR'),
+    resposta:resp,
+    ataxia:S.ata==='ok'?'Por mim tudo bem':(S.ata==='res'?'Tem ressalvas':''),
+    data_date:S.date,
+    horario:S.time,
+    reserva_status:S.time==='19:00'?'Confirmada (19:00)':'Apenas 19:00 reservado',
+    restaurante:S.rest,
+    endereco:S.addr,
+    beijo:M.est==='sim'?`Pode ser (${M.termo})`:(M.est==='nao'?'Melhor só o papo':'')
+  };
+  try{
+    const url=`${API}?sheet=${encodeURIComponent(SHEET_NAME)}`;
+    const r=await fetch(url,{
+      method:'POST',
+      headers:{'Accept':'application/json','Content-Type':'application/json'},
+      body:JSON.stringify({data:[data]})
+    });
+    if(!r.ok){
+      const err=await r.text();
+      console.error('Erro SheetDB:',r.status,err);
+      toast(`Erro ${r.status} ao salvar na planilha`);
+      return false;
+    }
+    return true;
+  }catch(e){console.error(e);return false;}
+}
+
+async function conclude(btn,resp,next){
+  const t=btn.textContent;btn.disabled=true;btn.textContent='Enviando...';
+  const ok=await send(resp);btn.disabled=false;btn.textContent=t;
+  if(ok)go(next);
+}
+
+$('conclude-no').onclick=e=>conclude(e.currentTarget,'NÃO','refuse');
+$('conclude-yes').onclick=e=>conclude(e.currentTarget,'SIM','done');
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>b.hasAttribute('data-back')?back(b.dataset.go):go(b.dataset.go));
+document.querySelectorAll('[data-reset]').forEach(b=>b.onclick=resetAll);
+
+// Pergunta do beijo: cada botão abre a sua página
+document.querySelectorAll('[data-est]').forEach(b=>b.onclick=()=>{
+  M.est=b.dataset.est;
+  M.termo='';
+  mark('[data-termo]','termo','');
+  $('err3').classList.add('hidden');
+  go(M.est==='sim'?'pic-sim':'pic-nao');
+});
+
+// Escolha única das cláusulas
+document.querySelectorAll('[data-termo]').forEach(b=>b.onclick=()=>{
+  M.termo=b.dataset.termo;
+  mark('[data-termo]','termo',M.termo);
+  $('err3').classList.add('hidden');
+});
+
+$('to-sum').onclick=()=>{
+  if(!M.termo){$('err3').classList.remove('hidden');return;}
+  $('err3').classList.add('hidden');
+  summary();
+};
+$('to-sum-nao').onclick=()=>summary();
+
+resetAll();
+</script>
+</body>
+</html>
